@@ -3,10 +3,7 @@
   "shortName": "soneium",
   "title": "Soneium mainnet",
   "chain": "ETH",
-  "rpc": [
-    "https://rpc.soneium.org",
-    "https://rpc.swiftnodes.io/rpc/soneium?key=${SWIFTNODES_API_KEY}"
-  ],
+  "rpc": ["https://rpc.soneium.org"],
   "faucets": [],
   "nativeCurrency": {
     "name": "Ether",
@@ -26,7 +23,7 @@
     },
     {
       "name": "OKLink",
-      "url": "https://soneium.blockscout.com",
+      "url": "https://www.okx.com/web3/explorer/soneium",
       "standard": "EIP3091"
     },
     {

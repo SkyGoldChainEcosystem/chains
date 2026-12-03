@@ -1,10 +1,7 @@
 {
   "name": "Data Network",
   "chain": "DATA",
-  "rpc": [
-    "https://mainnet.datarpc.io",
-    "https://rpc.swiftnodes.io/rpc/story?key=${SWIFTNODES_API_KEY}"
-  ],
+  "rpc": ["https://mainnet.datarpc.io"],
   "faucets": [],
   "nativeCurrency": {
     "name": "DATA",

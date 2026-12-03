@@ -175,14 +175,6 @@
     "format": "png"
   }]
 }, {
-  "name": "tsx",
-  "icons": [{
-    "url": "ipfs://bafkreibypfpza5a6ki737amfpfp756623zvlhoif2mdwu2pb5ks62r46qa",
-    "width": 512,
-    "height": 512,
-    "format": "png"
-  }]
-}, {
   "name": "omnia",
   "icons": [{
     "url": "ipfs://QmdNQMFxcjB9PAP1LZVqaQmyppV5QGTqXXmbBeQyaTUpMM",
@@ -580,14 +572,6 @@
     "url": "ipfs://QmTmo2QAtX5PbhX96vewnvH4Vc5H83Ft2DJGi6tAqTcFij",
     "width": 1000,
     "height": 981,
-    "format": "png"
-  }]
-}, {
-  "name": "innbc",
-  "icons": [{
-    "url": "ipfs://Qmd2EbGnQLDT8qb8Ve6WxN4QsHFJECdvo2kkPki5pZeCqM",
-    "width": 512,
-    "height": 512,
     "format": "png"
   }]
 }, {
@@ -1615,14 +1599,6 @@
     "width": 327,
     "height": 313,
     "format": "svg"
-  }]
-}, {
-  "name": "riverbit",
-  "icons": [{
-    "url": "ipfs://QmdxBhwtaZS3nkGBiZesdsJUpxBveVruxeubWmUm5TwHYv",
-    "width": 512,
-    "height": 512,
-    "format": "png"
   }]
 }, {
   "name": "eos",
@@ -2791,14 +2767,6 @@
     "width": 480,
     "height": 480,
     "format": "svg"
-  }]
-}, {
-  "name": "synergy-network",
-  "icons": [{
-    "url": "ipfs://bafkreifz475oynfknu7yjfkb6dqbb2cxxd7mgposk4dnqode4jwitw3c44",
-    "width": 512,
-    "height": 512,
-    "format": "png"
   }]
 }, {
   "name": "memo",
@@ -5209,14 +5177,6 @@
     "format": "png"
   }]
 }, {
-  "name": "skyx",
-  "icons": [{
-    "url": "ipfs://QmRzXhdNG8Jb8qZxrUHTj5sXRGjcG6NUBRe1YNeZmerKuB",
-    "width": 640,
-    "height": 640,
-    "format": "jpg"
-  }]
-}, {
   "name": "gitshockchain",
   "icons": [{
     "url": "ipfs://bafkreifqpj5jkjazvh24muc7wv4r22tihzzl75cevgecxhvojm4ls6mzpq",
@@ -6683,14 +6643,6 @@
     "format": "png"
   }]
 }, {
-  "name": "steemvm",
-  "icons": [{
-    "url": "ipfs://QmUjyykenFf2osDK1We77zxtoZBJYF18V1LrXq2KfexhNj",
-    "width": 256,
-    "height": 256,
-    "format": "png"
-  }]
-}, {
   "name": "magape",
   "icons": [{
     "url": "ipfs://QmPsxWMvnxnZ9dZcRJJMaE24o34dQsnsAMCJh3kVDrE1aB",
@@ -7283,14 +7235,6 @@
     "format": "png"
   }]
 }, {
-  "name": "bluewolfchain",
-  "icons": [{
-    "url": "ipfs://QmUQ2TvxYFSwGCgpPuTNgAiFwFwh4ByDbqoD9sA1tBZPCY",
-    "width": 512,
-    "height": 512,
-    "format": "png"
-  }]
-}, {
   "name": "lukso",
   "icons": [{
     "url": "ipfs://bafkreid3bbfc4jgzcurebnn6vwjcp6gxwewqpjep4nouqkq4k4jlmsldpy",
@@ -7381,7 +7325,7 @@
 }, {
   "name": "zetaphy",
   "icons": [{
-    "url": "ipfs://bafkreiazxgczetev7j2mxdv4i5htnbhyx4fhtmngspqao4mit22o667giq",
+    "url": "ipfs://QmSs2ktbkKLfh9xC4iPWSepQMCuK2JY2tWWf7bmyyAeWfz",
     "width": 256,
     "height": 256,
     "format": "png"
@@ -7949,9 +7893,9 @@
 }, {
   "name": "dotonechain",
   "icons": [{
-    "url": "ipfs://QmfBCtnDCsjsSiAevyDpqRJa2rmJeBNBkHP1pb2uywW1Kp",
-    "width": 2558,
-    "height": 2558,
+    "url": "ipfs://QmRmQKK8ZQA7ohmQB97v9vJZZ67yERUnmQJBNYmNk1v6fj",
+    "width": 350,
+    "height": 350,
     "format": "png"
   }]
 }, {

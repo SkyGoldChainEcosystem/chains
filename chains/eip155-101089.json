@@ -1,22 +1,22 @@
 {
-  "name": "Xitchain Testnet",
+  "name": "Xitcoin Testnet",
   "chain": "XITCOIN",
-  "faucets": ["https://faucet-testnet.xitchain.com/"],
-  "rpc": ["https://evm-rpc-testnet.xitchain.com"],
+  "faucets": ["https://faucet-testnet.xitcoin.org/"],
+  "rpc": ["https://evm-rpc-testnet.xitcoin.org"],
   "nativeCurrency": {
     "name": "Xitcoin",
     "symbol": "XTC",
     "decimals": 18
   },
-  "infoURL": "https://xitcoin.com/chain/",
+  "infoURL": "https://xitcoin.gitbook.io/guide/",
   "shortName": "xtct",
   "chainId": 101089,
   "networkId": 101089,
   "icon": "xitcoin",
   "explorers": [
     {
-      "name": "Xitchain Testnet Explorer",
-      "url": "https://evm-explorer-testnet.xitchain.com",
+      "name": "Xitcoin Testnet Explorer",
+      "url": "https://evm-explorer-testnet.xitcoin.org",
       "standard": "EIP3091"
     }
   ]

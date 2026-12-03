@@ -5,8 +5,8 @@
   "rpc": ["https://app.testnet.strato.nexus/rpc"],
   "faucets": [],
   "nativeCurrency": {
-    "name": "STRATO",
-    "symbol": "STRATO",
+    "name": "USDST",
+    "symbol": "USDST",
     "decimals": 18
   },
   "infoURL": "https://strato.nexus",

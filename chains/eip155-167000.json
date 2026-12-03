@@ -6,8 +6,7 @@
   "rpc": [
     "https://rpc.mainnet.taiko.xyz",
     "https://taiko-rpc.publicnode.com",
-    "wss://taiko-rpc.publicnode.com",
-    "https://rpc.swiftnodes.io/rpc/taiko?key=${SWIFTNODES_API_KEY}"
+    "wss://taiko-rpc.publicnode.com"
   ],
   "faucets": [],
   "nativeCurrency": {

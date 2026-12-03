@@ -8,7 +8,7 @@
     "https://erpc.rope.network",
     "wss://ws.rope.network"
   ],
-  "faucets": [],
+  "faucets": ["https://faucet.datachain.network"],
   "nativeCurrency": {
     "name": "DC FAT",
     "symbol": "FAT",
