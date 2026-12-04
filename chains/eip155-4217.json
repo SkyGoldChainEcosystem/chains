@@ -19,11 +19,6 @@
       "url": "https://explore.tempo.xyz",
       "icon": "tempo",
       "standard": "EIP3091"
-    },
-    {
-      "name": "Codex Scan",
-      "url": "https://scan.codex.io/tempo",
-      "standard": "EIP3091"
     }
   ]
 }

@@ -24,11 +24,6 @@
       "url": "https://megaeth.blockscout.com",
       "icon": "blockscout",
       "standard": "EIP3091"
-    },
-    {
-      "name": "Codex Scan",
-      "url": "https://scan.codex.io/mega",
-      "standard": "EIP3091"
     }
   ],
   "parent": {

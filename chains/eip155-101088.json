@@ -1,5 +1,5 @@
 {
-  "name": "Xitchain",
+  "name": "Xitcoin",
   "chain": "XITCOIN",
   "faucets": [],
   "rpc": [],
@@ -8,7 +8,7 @@
     "symbol": "XTC",
     "decimals": 18
   },
-  "infoURL": "https://xitcoin.com/chain/",
+  "infoURL": "https://xitcoin.gitbook.io/guide/",
   "shortName": "Xitcoin",
   "chainId": 101088,
   "networkId": 101088,

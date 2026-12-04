@@ -34,11 +34,6 @@
       "url": "https://explorer.soniclabs.com",
       "icon": "sonic",
       "standard": "none"
-    },
-    {
-      "name": "Codex Scan",
-      "url": "https://scan.codex.io/sonic",
-      "standard": "EIP3091"
     }
   ]
 }

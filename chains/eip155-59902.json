@@ -6,7 +6,7 @@
     "https://metis-sepolia-rpc.publicnode.com",
     "wss://metis-sepolia-rpc.publicnode.com"
   ],
-  "faucets": [],
+  "faucets": ["https://sepolia.faucet.metisdevops.link"],
   "nativeCurrency": {
     "name": "tMetis",
     "symbol": "tMETIS",

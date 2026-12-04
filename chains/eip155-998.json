@@ -1,15 +1,9 @@
 {
   "name": "Hyperliquid EVM Testnet",
   "chain": "HYPE",
-  "rpc": [
-    "https://rpc.hyperliquid-testnet.xyz/evm",
-    "https://api.hyperliquid-testnet.xyz/evm"
-  ],
+  "rpc": ["https://api.hyperliquid-testnet.xyz/evm"],
   "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
-  "faucets": [
-    "https://faucet.chainstack.com/hyperliquid-testnet-faucet",
-    "https://faucet.quicknode.com/hyperliquid"
-  ],
+  "faucets": [],
   "nativeCurrency": {
     "name": "HYPE",
     "symbol": "HYPE",
@@ -19,7 +13,6 @@
   "shortName": "hype-evm-testnet",
   "chainId": 998,
   "networkId": 998,
-  "slip44": 1,
   "explorers": [],
   "redFlags": ["reusedChainId"]
 }
