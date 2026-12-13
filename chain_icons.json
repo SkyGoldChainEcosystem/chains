@@ -103,6 +103,14 @@
     "format": "png"
   }]
 }, {
+  "name": "bilo",
+  "icons": [{
+    "url": "ipfs://QmWcw6QXC4i7XfP3rN7Hm3hNGDoWeZiZLQziL89wKUKBcQ",
+    "width": 512,
+    "height": 512,
+    "format": "png"
+  }]
+}, {
   "name": "naga",
   "icons": [{
     "url": "ipfs://QmWrjS43miGAKEzKyNn1YajFn4zG7cDiPiaNHF1gTqKR91",
@@ -2905,6 +2913,14 @@
     "format": "svg"
   }]
 }, {
+  "name": "kuspin",
+  "icons": [{
+    "url": "ipfs://bafkreihfpdtgx3xclbw6al6r5tto6nawsjm3pa3szkxu2gxu3cjxrqtcce",
+    "width": 1024,
+    "height": 1024,
+    "format": "png"
+  }]
+}, {
   "name": "hap",
   "icons": [{
     "url": "ipfs://QmQ4V9JC25yUrYk2kFJwmKguSsZBQvtGcg6q9zkDV8mkJW",
@@ -3358,6 +3374,14 @@
     "url": "ipfs://QmbpQPpjKy1bkDmuzCSSE9iFTUK37AiWYgJbgN3Fr7MWYq",
     "width": 512,
     "height": 557,
+    "format": "png"
+  }]
+}, {
+  "name": "lemniscate",
+  "icons": [{
+    "url": "ipfs://QmYMcddWjoPAJVtJZf3zZj8eqc5y8gSpgq2Vpz9LCnMqxQ",
+    "width": 340,
+    "height": 384,
     "format": "png"
   }]
 }, {
@@ -4270,6 +4294,14 @@
     "url": "ipfs://QmZqpxKsZwBB7PL36RgYZA6mFQJUB5RyTtYi1zpMZC5VWj",
     "width": 1000,
     "height": 1000,
+    "format": "png"
+  }]
+}, {
+  "name": "oysbio",
+  "icons": [{
+    "url": "ipfs://QmUaoFv7kAknATnwSZQGWMQ9YJA52Bxdk3ay6Lix96tysk",
+    "width": 512,
+    "height": 512,
     "format": "png"
   }]
 }, {
@@ -7013,9 +7045,9 @@
 }, {
   "name": "gut",
   "icons": [{
-    "url": "ipfs://QmcVCd2aDK3xYF7LCjLPkG72h2VDrVVg3Fs19eDCmThq5R",
-    "width": 512,
-    "height": 512,
+    "url": "ipfs://bafkreiesdsbbs6awimsfqp7xpvrrasz7lle4udm3zrkxtkmqdignpsguqe",
+    "width": 256,
+    "height": 256,
     "format": "png"
   }]
 }, {
@@ -9097,6 +9129,14 @@
     "width": 512,
     "height": 512,
     "format": "svg"
+  }]
+}, {
+  "name": "pgrc",
+  "icons": [{
+    "url": "ipfs://bafkreig7gsv6jsiyxmazvbnnyxalan5rvkns4ckl6dfvgbpl2pli32lxum",
+    "width": 256,
+    "height": 256,
+    "format": "png"
   }]
 }, {
   "name": "pepenetwork",

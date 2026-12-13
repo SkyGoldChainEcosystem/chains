@@ -3831,7 +3831,7 @@
     "decimals": 18
   },
   "rpc": ["https://rpc.virbicoin.com"],
-  "faucets": [],
+  "faucets": ["https://pool.virbicoin.com/faucet"],
   "infoURL": "https://www.virbicoin.com"
 }, {
   "name": "Telos zkEVM Testnet",
@@ -5754,7 +5754,7 @@
     "symbol": "TEL",
     "decimals": 18
   },
-  "rpc": [],
+  "rpc": ["https://rpc.telcoin.network"],
   "faucets": [],
   "infoURL": "https://telcoin.network"
 }, {
@@ -6560,7 +6560,7 @@
     "symbol": "HAUST",
     "decimals": 18
   },
-  "rpc": ["https://haust-network-rpc.eu-north-2.gateway.fm"],
+  "rpc": [],
   "faucets": [],
   "infoURL": "https://haust.network/"
 }, {
@@ -9008,6 +9008,19 @@
   "faucets": [],
   "infoURL": "https://chainx.org"
 }, {
+  "name": "Zebvix Mainnet",
+  "chainId": 1502,
+  "shortName": "zxv",
+  "networkId": 1502,
+  "nativeCurrency": {
+    "name": "Zebvix",
+    "symbol": "ZXV",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.zebvixchain.com/"],
+  "faucets": [],
+  "infoURL": "https://zebvixchain.com/"
+}, {
   "name": "Sherpax Mainnet",
   "chainId": 1506,
   "shortName": "Sherpax",
@@ -9891,6 +9904,19 @@
   "rpc": ["https://layer2.redefi.world"],
   "faucets": [],
   "infoURL": "https://redefi.world"
+}, {
+  "name": "Zebvix Testnet",
+  "chainId": 1902,
+  "shortName": "tzxv",
+  "networkId": 1902,
+  "nativeCurrency": {
+    "name": "Test Zebvix",
+    "symbol": "tZXV",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc-testnet.zebvixchain.com/"],
+  "faucets": [],
+  "infoURL": "https://zebvixchain.com/network/"
 }, {
   "name": "Sports Chain Network",
   "chainId": 1904,
@@ -11358,7 +11384,7 @@
     "decimals": 18
   },
   "rpc": ["https://rpc.testnet.stable.xyz"],
-  "faucets": ["https://faucet.stable.xyz"],
+  "faucets": ["https://www.stable.xyz/faucet"],
   "infoURL": "https://stable.xyz"
 }, {
   "name": "Antofy Mainnet",
@@ -11932,6 +11958,19 @@
   "rpc": ["https://rpc-testnet.hausserver.xyz", "wss://rpc-testnet.hausserver.xyz"],
   "faucets": ["https://faucet-testnet.hausserver.xyz"],
   "infoURL": "https://www.hausserver.xyz"
+}, {
+  "name": "Bilo",
+  "chainId": 2453,
+  "shortName": "bilo",
+  "networkId": 2453,
+  "nativeCurrency": {
+    "name": "Bilo",
+    "symbol": "BILO",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.bilo.network"],
+  "faucets": [],
+  "infoURL": "https://explorer.bilo.network/#/hakkinda"
 }, {
   "name": "Hybrid Chain Network Testnet",
   "chainId": 2458,
@@ -12908,6 +12947,19 @@
   "faucets": [],
   "infoURL": "https://irys.xyz"
 }, {
+  "name": "VirBiCoin Testnet",
+  "chainId": 3290,
+  "shortName": "tvbc",
+  "networkId": 3290,
+  "nativeCurrency": {
+    "name": "Test VBC",
+    "symbol": "tVBC",
+    "decimals": 18
+  },
+  "rpc": ["https://testnet.virbicoin.com/rpc"],
+  "faucets": ["https://testnet.virbicoin.com/faucet"],
+  "infoURL": "https://www.virbicoin.com"
+}, {
   "name": "Realio Testnet",
   "chainId": 3300,
   "shortName": "realiotestnet",
@@ -13385,7 +13437,7 @@
     "symbol": "ZTPHY",
     "decimals": 18
   },
-  "rpc": ["https://129-221-199-191.sslip.io"],
+  "rpc": ["https://rpc.sawasdeecoin.com", "https://129-221-199-191.sslip.io"],
   "faucets": ["https://app.sawasdeecoin.com/?tab=earn"],
   "infoURL": "https://app.sawasdeecoin.com"
 }, {
@@ -13544,6 +13596,19 @@
   "rpc": ["https://rpc.favoscan.com"],
   "faucets": [],
   "infoURL": "https://www.favoscan.com"
+}, {
+  "name": "Haust Network",
+  "chainId": 3864,
+  "shortName": "haust-network",
+  "networkId": 3864,
+  "nativeCurrency": {
+    "name": "Haust",
+    "symbol": "HAUST",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.haust.gateway.fm", "wss://rpc.haust.gateway.fm/ws"],
+  "faucets": [],
+  "infoURL": "https://haust.network/"
 }, {
   "name": "Firechain zkEVM Ghostrider",
   "chainId": 3885,
@@ -14532,6 +14597,19 @@
   "rpc": ["https://babel-api.testnet.iotex.io"],
   "faucets": ["https://faucet.iotex.io/"],
   "infoURL": "https://iotex.io"
+}, {
+  "name": "IoTeX BunkerNet",
+  "chainId": 4691,
+  "shortName": "iotex-bunkernet",
+  "networkId": 4691,
+  "nativeCurrency": {
+    "name": "IoTeX",
+    "symbol": "IOTX",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://github.com/iotexproject/iips/pull/95"
 }, {
   "name": "DAGREX Mainnet",
   "chainId": 4747,
@@ -16561,6 +16639,19 @@
   "faucets": [],
   "infoURL": "https://nibiru.fi"
 }, {
+  "name": "Quantum Solution Coin Mainnet",
+  "chainId": 7217,
+  "shortName": "qsc",
+  "networkId": 7217,
+  "nativeCurrency": {
+    "name": "Quantum Solution Coin",
+    "symbol": "QSC",
+    "decimals": 18
+  },
+  "rpc": ["https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"],
+  "faucets": [],
+  "infoURL": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev"
+}, {
   "name": "Nibiru devnet-3",
   "chainId": 7222,
   "shortName": "nibiru-devnet-3",
@@ -18133,6 +18224,19 @@
   "rpc": ["https://rpc.haven1.org"],
   "faucets": [],
   "infoURL": "https://www.haven1.org"
+}, {
+  "name": "Bronk Network",
+  "chainId": 8819,
+  "shortName": "bronk",
+  "networkId": 8819,
+  "nativeCurrency": {
+    "name": "Bronk",
+    "symbol": "BRONK",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.bronkxbank.com"],
+  "faucets": [],
+  "infoURL": "https://bronkxbank.com"
 }, {
   "name": "IOTA EVM",
   "chainId": 8822,
@@ -20018,6 +20122,19 @@
   "rpc": ["https://rpc-test.statemesh.net"],
   "faucets": ["https://faucet.statemesh.net"],
   "infoURL": "https://statemesh.net"
+}, {
+  "name": "Ulejra Network",
+  "chainId": 11415,
+  "shortName": "ulejra",
+  "networkId": 11415,
+  "nativeCurrency": {
+    "name": "Ulejra Network Gas (no value)",
+    "symbol": "ULJGAS",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.ulejra.org"],
+  "faucets": [],
+  "infoURL": "https://ulejra.ai"
 }, {
   "name": "Shyft Testnet",
   "chainId": 11437,
@@ -22177,6 +22294,19 @@
   "faucets": [],
   "infoURL": "https://bsquarelab.com/"
 }, {
+  "name": "SkyGold Mainnet",
+  "chainId": 22018,
+  "shortName": "skygold",
+  "networkId": 22018,
+  "nativeCurrency": {
+    "name": "SkyGold",
+    "symbol": "SGOLD",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc-mainnet.skygoldchainecosystem.com"],
+  "faucets": [],
+  "infoURL": "https://skygoldchainecosystem.com"
+}, {
   "name": "Taycan",
   "chainId": 22023,
   "shortName": "SFL",
@@ -22839,6 +22969,19 @@
   "rpc": [],
   "faucets": [],
   "infoURL": "https://tractsafe.com"
+}, {
+  "name": "Gensyn Testnet",
+  "chainId": 28482,
+  "shortName": "gensyn-testnet",
+  "networkId": 28482,
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.testnet.gensyn.ai"],
+  "faucets": [],
+  "infoURL": "https://gensyn.network/"
 }, {
   "name": "Vizing Testnet",
   "chainId": 28516,
@@ -25102,6 +25245,19 @@
   "faucets": [],
   "infoURL": "https://www.erbie.io"
 }, {
+  "name": "FrostBit",
+  "chainId": 51025,
+  "shortName": "frostbit",
+  "networkId": 51025,
+  "nativeCurrency": {
+    "name": "FrostBit",
+    "symbol": "FB",
+    "decimals": 18
+  },
+  "rpc": ["https://frostbit.io/rpc"],
+  "faucets": [],
+  "infoURL": "https://frostbit.io"
+}, {
   "name": "Lumoz Testnet Alpha",
   "chainId": 51178,
   "shortName": "Lumoz-Testnet",
@@ -26414,6 +26570,32 @@
   "rpc": ["https://cheesescan.com/rpc", "https://rpc1.cheesescan.com", "https://rpc2.cheesescan.com"],
   "faucets": ["https://cheesescan.com/faucet"],
   "infoURL": "https://cheesescan.com"
+}, {
+  "name": "OysBio Chain",
+  "chainId": 69797,
+  "shortName": "oys",
+  "networkId": 69797,
+  "nativeCurrency": {
+    "name": "OysBio",
+    "symbol": "OYS",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.oys.bio", "wss://rpc.oys.bio/ws"],
+  "faucets": [],
+  "infoURL": "https://oys.bio"
+}, {
+  "name": "OysBio Chain Testnet",
+  "chainId": 69798,
+  "shortName": "oys-test",
+  "networkId": 69798,
+  "nativeCurrency": {
+    "name": "OysBio Test",
+    "symbol": "tOYS",
+    "decimals": 18
+  },
+  "rpc": ["https://testnet-rpc.oys.bio", "wss://testnet-rpc.oys.bio/ws"],
+  "faucets": ["https://app.oys.bio/testnet/faucet"],
+  "infoURL": "https://oys.bio"
 }, {
   "name": "ILITY Testnet",
   "chainId": 69923,
@@ -27897,6 +28079,19 @@
   "faucets": ["https://scoville-faucet.chiliz.com"],
   "infoURL": "https://www.chiliz.com/en/chain"
 }, {
+  "name": "KuSpin Chain",
+  "chainId": 88881,
+  "shortName": "ksp",
+  "networkId": 88881,
+  "nativeCurrency": {
+    "name": "KuSpin",
+    "symbol": "KUSP",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.kuspin.app", "wss://rpc.kuspin.app/ws"],
+  "faucets": [],
+  "infoURL": "https://kuspin.app"
+}, {
   "name": "Chiliz Spicy Testnet",
   "chainId": 88882,
   "shortName": "chzspicy",
@@ -27922,6 +28117,19 @@
   "rpc": ["https://rpc.chiliz.com", "https://rpc.ankr.com/chiliz", "https://chiliz.publicnode.com", "https://rpc.swiftnodes.io/rpc/chiliz?key=${SWIFTNODES_API_KEY}"],
   "faucets": ["https://spicy-faucet.chiliz.com", "https://tatum.io/faucets/chiliz"],
   "infoURL": "https://chiliz.com"
+}, {
+  "name": "KuSpin Testnet",
+  "chainId": 88889,
+  "shortName": "tksp",
+  "networkId": 88889,
+  "nativeCurrency": {
+    "name": "Test KuSpin",
+    "symbol": "tKUSP",
+    "decimals": 18
+  },
+  "rpc": ["https://testnet-rpc.kuspin.app", "wss://testnet-rpc.kuspin.app/ws"],
+  "faucets": [],
+  "infoURL": "https://kuspin.app"
 }, {
   "name": "Unite",
   "chainId": 88899,
@@ -29015,7 +29223,7 @@
   "faucets": [],
   "infoURL": "https://imuat.intainmarkets.us"
 }, {
-  "name": "Creditcoin",
+  "name": "CTC Chain",
   "chainId": 102030,
   "shortName": "ctc",
   "networkId": 102030,
@@ -29026,9 +29234,9 @@
   },
   "rpc": ["https://mainnet3.creditcoin.network"],
   "faucets": [],
-  "infoURL": "https://creditcoin.org"
+  "infoURL": "https://ctcchain.org"
 }, {
-  "name": "Creditcoin Testnet",
+  "name": "CTC Chain Testnet",
   "chainId": 102031,
   "shortName": "ctctest",
   "networkId": 102031,
@@ -29039,9 +29247,9 @@
   },
   "rpc": ["https://rpc.cc3-testnet.creditcoin.network"],
   "faucets": [],
-  "infoURL": "https://creditcoin.org"
+  "infoURL": "https://ctcchain.org"
 }, {
-  "name": "Creditcoin Devnet",
+  "name": "CTC Chain Devnet",
   "chainId": 102032,
   "shortName": "ctcdev",
   "networkId": 102032,
@@ -29052,7 +29260,7 @@
   },
   "rpc": ["https://rpc.cc3-devnet.creditcoin.network"],
   "faucets": [],
-  "infoURL": "https://creditcoin.org"
+  "infoURL": "https://ctcchain.org"
 }, {
   "name": "Crystaleum",
   "chainId": 103090,
@@ -30572,6 +30780,19 @@
     "decimals": 18
   },
   "rpc": ["https://testnet-rpc.bloclabs.io"],
+  "faucets": [],
+  "infoURL": "https://bloclabs.io"
+}, {
+  "name": "blocLabs Network",
+  "chainId": 202612,
+  "shortName": "bloclabs",
+  "networkId": 202612,
+  "nativeCurrency": {
+    "name": "blocLabs Gas",
+    "symbol": "bGAS",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.bloclabs.io"],
   "faucets": [],
   "infoURL": "https://bloclabs.io"
 }, {
@@ -32668,9 +32889,9 @@
   "faucets": [],
   "infoURL": "https://conwai.net"
 }, {
-  "name": "Gensyn Testnet",
+  "name": "Gensyn Testnet Deprecated",
   "chainId": 685685,
-  "shortName": "gensyn-testnet",
+  "shortName": "gensyn-testnet-deprecated",
   "networkId": 685685,
   "nativeCurrency": {
     "name": "Ether",
@@ -32690,7 +32911,7 @@
     "symbol": "ETH",
     "decimals": 18
   },
-  "rpc": ["https://gensyn-mainnet.g.alchemy.com/public"],
+  "rpc": ["https://rpc-gensyn-mainnet.t.conduit.xyz"],
   "faucets": [],
   "infoURL": "https://gensyn.network/"
 }, {
@@ -33097,6 +33318,19 @@
   "faucets": [],
   "infoURL": "https://inkg.org"
 }, {
+  "name": "ProGamer",
+  "chainId": 777077,
+  "shortName": "pgrc",
+  "networkId": 777077,
+  "nativeCurrency": {
+    "name": "ProGamer",
+    "symbol": "PGRC",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.pgrcoin.com"],
+  "faucets": [],
+  "infoURL": "https://pgrcoin.com"
+}, {
   "name": "MANORA L2 Testnet",
   "chainId": 777772,
   "shortName": "manora-testnet",
@@ -33214,6 +33448,19 @@
   "faucets": ["https://www.syrax.global/faucet.html"],
   "infoURL": "https://www.syrax.global"
 }, {
+  "name": "Lemniscate Mainnet",
+  "chainId": 800000,
+  "shortName": "lmns",
+  "networkId": 800000,
+  "nativeCurrency": {
+    "name": "Lemniscate",
+    "symbol": "LMNS",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://lemniscate.network"
+}, {
   "name": "OctaSpace",
   "chainId": 800001,
   "shortName": "octa",
@@ -33226,6 +33473,19 @@
   "rpc": ["https://rpc.octa.space", "wss://rpc.octa.space"],
   "faucets": [],
   "infoURL": "https://octa.space"
+}, {
+  "name": "Lemniscate Testnet",
+  "chainId": 800008,
+  "shortName": "lmns-testnet",
+  "networkId": 800008,
+  "nativeCurrency": {
+    "name": "Lemniscate Testnet",
+    "symbol": "tLMNS",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://lemniscate.network"
 }, {
   "name": "Ethpar Testnet",
   "chainId": 806582,
@@ -33838,6 +34098,19 @@
   "faucets": [],
   "infoURL": "https://stablecoin.nagafintech.com/#/app/home"
 }, {
+  "name": "MyRx PQC Testnet",
+  "chainId": 1024087,
+  "shortName": "myrxpqt",
+  "networkId": 1024087,
+  "nativeCurrency": {
+    "name": "MyRx PQC Test Token",
+    "symbol": "tMRXPQ",
+    "decimals": 18
+  },
+  "rpc": ["https://pqc-testnet-rpc.myrxwallet.io"],
+  "faucets": ["https://faucet-testnet.myrxwallet.io"],
+  "infoURL": "https://myrxwallet.io"
+}, {
   "name": "Netmind Chain Testnet",
   "chainId": 1100789,
   "shortName": "nmtTest",
@@ -34097,6 +34370,19 @@
   "rpc": ["https://albireo-rpc.playfi.ai"],
   "faucets": [],
   "infoURL": "https://www.playfi.ai/"
+}, {
+  "name": "Qedem",
+  "chainId": 1618033,
+  "shortName": "qdm",
+  "networkId": 1618033,
+  "nativeCurrency": {
+    "name": "Qedem",
+    "symbol": "QDM",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://qedem.org"
 }, {
   "name": "Xterio Testnet",
   "chainId": 1637450,
@@ -34578,6 +34864,19 @@
   "rpc": ["https://geneva-rpc.moonchain.com"],
   "faucets": [],
   "infoURL": "https://doc.mxc.com/docs/intro"
+}, {
+  "name": "OYO Network",
+  "chainId": 5200207,
+  "shortName": "oyo",
+  "networkId": 5200207,
+  "nativeCurrency": {
+    "name": "OYO",
+    "symbol": "OYO",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.oyonetwork.com"],
+  "faucets": [],
+  "infoURL": "https://oyonetwork.com"
 }, {
   "name": "Electroneum Testnet",
   "chainId": 5201420,
@@ -36620,6 +36919,19 @@
   "faucets": [],
   "infoURL": "https://gather.network"
 }, {
+  "name": "MyRx PQC Mainnet",
+  "chainId": 203204205,
+  "shortName": "myrxpq",
+  "networkId": 203204205,
+  "nativeCurrency": {
+    "name": "MyRx PQC Token",
+    "symbol": "MRXPQ",
+    "decimals": 18
+  },
+  "rpc": ["https://pqc-rpc.myrxwallet.io"],
+  "faucets": [],
+  "infoURL": "https://myrxwallet.io"
+}, {
   "name": "Kanazawa",
   "chainId": 222000222,
   "shortName": "kanazawa",
@@ -37192,6 +37504,19 @@
   "faucets": [],
   "infoURL": "https://www.itaninetworkchain.com"
 }, {
+  "name": "KDAR Network",
+  "chainId": 1262764370,
+  "shortName": "kdar",
+  "networkId": 1262764370,
+  "nativeCurrency": {
+    "name": "KDAR Gold",
+    "symbol": "KDARG",
+    "decimals": 18
+  },
+  "rpc": ["https://rpc.kdartechnologies.io"],
+  "faucets": [],
+  "infoURL": "https://kdartechnologies.io"
+}, {
   "name": "HUMAN Protocol",
   "chainId": 1273227453,
   "shortName": "human-mainnet",
@@ -37633,6 +37958,32 @@
   "rpc": ["https://rpc-sepolia.silicon.network", "https://silicon-testnet.nodeinfra.com"],
   "faucets": [],
   "infoURL": "https://docs.silicon.network"
+}, {
+  "name": "Geode",
+  "chainId": 1734700900,
+  "shortName": "geode",
+  "networkId": 1734700900,
+  "nativeCurrency": {
+    "name": "GEODE",
+    "symbol": "GEODE",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://geodechain.com"
+}, {
+  "name": "Geode Testnet",
+  "chainId": 1734700916,
+  "shortName": "geodet",
+  "networkId": 1734700916,
+  "nativeCurrency": {
+    "name": "Testnet GEODE",
+    "symbol": "tGEODE",
+    "decimals": 18
+  },
+  "rpc": [],
+  "faucets": [],
+  "infoURL": "https://geodechain.com"
 }, {
   "name": "Kakarot Sepolia (Deprecated)",
   "chainId": 1802203764,
